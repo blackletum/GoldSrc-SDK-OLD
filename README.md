@@ -1,3 +1,11 @@
+## OLD REPO
+
+The creator seems to have started fresh on a new account and a new project base here:
+
+https://github.com/reBlackShadow/GoldSrc-SDK
+
+_______________
+
 <p align="center">
   <img src="media/goldsrc-sdk.png" alt="GoldSrc-SDK" width="1000">
 </p>
